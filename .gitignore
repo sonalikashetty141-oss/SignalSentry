@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment secrets
+.env
+.env.*
+
+# Frontend
+node_modules/
+dist/
+
+# IDE and system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
